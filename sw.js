@@ -1,5 +1,5 @@
-const CACHE = 'barlog-c3b00e71938f'
-const FILES = ["./","assets/index-C7IfoDYj.css","assets/index-CQ1U5qqs.js","icon-180.png","icon-192.png","icon-512.png","icon.svg","index.html","manifest.webmanifest"]
+const CACHE = 'barlog-0a9e7fe2a890'
+const FILES = ["./","assets/index-BRR0pu6T.js","assets/index-G1Iu2oZ-.css","icon-180.png","icon-192.png","icon-512.png","icon.svg","index.html","manifest.webmanifest"]
 self.addEventListener('install', e => e.waitUntil(
   caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' }))))))
 self.addEventListener('activate', e => e.waitUntil(
